@@ -29,15 +29,17 @@ The SQL Query Composer GPTs are key to enabling users to add notes to the SpeakN
 - **Input**: "Buy two dozens eggs from Costco"
 - **Output**: 
   ```json
-{
-  "query": "INSERT INTO notes (note, createDate) VALUES ('Buy two dozens eggs from Costco', CURRENT_DATE)"
-}
+  {
+    "query": "INSERT INTO notes (note, createDate) VALUES ('Buy two dozens eggs from Costco', CURRENT_DATE)"
+  }
 
-Benefits
-Simplicity: Users can add notes in a conversational manner without worrying about formatting.
-Efficiency: Automating query generation streamlines the note-adding process.
-Accuracy: The system accurately translates varied inputs into the appropriate SQL queries.
-Future Enhancements
-Expanding Query Types: Broaden the range of queries that can be interpreted and formatted.
-Contextual Understanding: Enhance the system to better understand and categorize the context of notes.
+## Benefits
 
+- **Simplicity**: Users can add notes in a conversational manner without worrying about formatting.
+- **Efficiency**: Automating query generation streamlines the note-adding process.
+- **Accuracy**: The system accurately translates varied inputs into the appropriate SQL queries.
+
+## Future Enhancements
+
+- **Expanding Query Types**: Broaden the range of queries that can be interpreted and formatted.
+- **Contextual Understanding**: Enhance the system to better understand and categorize the context of notes.
