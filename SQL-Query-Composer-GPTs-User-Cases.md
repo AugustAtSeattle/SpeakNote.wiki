@@ -19,7 +19,7 @@ The SQL Query Composer GPTs are key to enabling users to add notes to the SpeakN
   }
 
 ### User Case 2: Logging Personal Notes
-- **Input**: "My son weighs 23 pounds"
+- **Input**: "My son weighs 100 pounds"
 - **Output**: 
   ```json
   {
