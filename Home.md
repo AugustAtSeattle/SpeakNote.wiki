@@ -28,4 +28,4 @@ We welcome contributions to the SpeakNote project! Please read our [Contribution
 
 Thank you for being a part of the SpeakNote community!
 
-_Last Updated: [Insert Date]_
+_Last Updated: Dec 2023
