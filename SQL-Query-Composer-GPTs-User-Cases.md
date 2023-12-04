@@ -1,6 +1,7 @@
 # SQL Query Composer GPTs User Cases
 
 This page demonstrates specific user cases for the SQL Query Composer GPTs in the SpeakNote application. The Composer interprets plain text inputs and converts them into SQL queries, formatted in JSON, for efficient database operations.
+
 SQL Query Composer GPTs : [GPTs](https://chat.openai.com/g/g-wY1oi4yWI-sql-query-composer-for-speaknote)
 
 ## Overview
