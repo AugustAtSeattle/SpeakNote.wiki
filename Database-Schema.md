@@ -19,17 +19,16 @@ CREATE TABLE IF NOT EXISTS notes (
 
 ## Standard Categories
 - **Work**: Notes related to professional tasks, meetings, or work-related reminders.
-- **Personal**: Notes for personal reminders, events, or tasks.
+- **Personal**: Notes for personal reminders, events, or tasks, also involving family matters, activities, and social engagements.
 - **Education**: Notes for academic or study-related content.
 - **Health**: Notes related to health appointments, fitness schedules, etc.
 - **Travel**: Notes about travel plans, itineraries, and related information.
-- **Family**: Notes involving family matters and activities.
-- **Social**: Notes related to social engagements and interactions.
+- **Shopping**: Lists or reminders for shopping and groceries.
+
 
 ## Additional Categories
 - **Financial**: For notes related to budgeting, investments, and financial planning.
 - **Hobbies**: For notes about personal hobbies or leisure activities.
-- **Shopping**: Lists or reminders for shopping and groceries.
 - **Recipes**: For keeping track of cooking recipes and culinary ideas.
 - **Technology**: Notes on tech-related topics and learnings.
 - **Career Development**: For notes about professional growth and job search.
