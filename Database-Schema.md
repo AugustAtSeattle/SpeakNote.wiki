@@ -34,3 +34,11 @@ CREATE TABLE IF NOT EXISTS notes (
 - **Technology**: Notes on tech-related topics and learnings.
 - **Career Development**: For notes about professional growth and job search.
 - **Spiritual**: Notes on religious activities and spiritual practices.
+
+# Note Status Descriptions
+
+- **Completed**: The task or note is finished.
+- **Pending**: The task or note is waiting to be started or done.
+- **Unknown**: It's not clear what the status of the task or note is.
+- **Recurring**: The task or note happens regularly, like weekly or monthly.
+
