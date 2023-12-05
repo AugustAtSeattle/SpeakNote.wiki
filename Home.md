@@ -5,6 +5,7 @@ This wiki serves as the central documentation hub for the SpeakNote project, an 
 ## Quick Links
 
 - [Database Schema](Database-Schema) - Detailed structure of the database used in SpeakNote.
+- [SQL Query Composer](SQL-Query-Composer-GPTs-User-Cases) - SQL Query Composer(GPTs) User Cases
 
 ## Overview
 
