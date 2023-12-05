@@ -13,8 +13,7 @@ CREATE TABLE IF NOT EXISTS notes (
     category TEXT,
     status TEXT NOT NULL
 );
-
-
+```
 
 # Note Categories
 
