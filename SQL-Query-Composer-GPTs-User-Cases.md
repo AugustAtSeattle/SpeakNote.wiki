@@ -15,23 +15,48 @@ The SQL Query Composer GPTs are key to enabling users to add notes to the SpeakN
 - **Output**: 
   ```json
   {
-    "query": "INSERT INTO notes (note, createDate, deadline) VALUES ('Meeting tomorrow at 10 AM', CURRENT_DATE, CURRENT_DATE + INTERVAL '1 day')"
+    "query": "INSERT INTO notes (subject, details, createDate, deadline, category, status) VALUES ('Meeting Reminder', 'Meeting scheduled for tomorrow at 10 AM', CURRENT_TIMESTAMP, DATE('now', '+1 day'), 'Work', 'Pending')"
   }
+
 
 ### User Case 2: Logging Personal Notes
 - **Input**: "My son weighs 100 pounds"
 - **Output**: 
   ```json
   {
-    "query": "INSERT INTO notes (note, createDate) VALUES ('My son weighs 23 pounds', CURRENT_DATE)"
+    "query": "INSERT INTO notes (subject, details, createDate, category, status) VALUES ('Son's Weight', 'My son weighs 100 pounds', CURRENT_TIMESTAMP, 'Health', 'Unknown')"
   }
 
-### User Case 3: Adding a Shopping Task
+### User Case 3: Query Personal Notes
+- **Input**: "what's son weight?"
+- **Output**: 
+  ```json
+  {
+    "query": "SELECT details FROM notes WHERE category = 'Health' AND (subject = 'Son''s Weight' OR details LIKE '%son weighs%') ORDER BY createDate DESC LIMIT 1"
+  }
+
+### User Case 4: Adding a Shopping Task
 - **Input**: "Buy two dozens eggs from Costco"
 - **Output**: 
   ```json
   {
-    "query": "INSERT INTO notes (note, createDate) VALUES ('Buy two dozens eggs from Costco', CURRENT_DATE)"
+    "query": "INSERT INTO notes (subject, details, createDate, category, status) VALUES ('Grocery Shopping', 'Buy two dozens eggs from Costco', CURRENT_TIMESTAMP, 'Shopping', 'Pending')"
+  }
+
+### User Case 5: Adding a Fact
+- **Input**: "Tundra's height 7 feet 2 with rack"
+- **Output**: 
+  ```json
+  {
+    "query": "INSERT INTO notes (subject, details, createDate, category, status) VALUES ('Tundra's Height', 'Tundra's height is 7 feet 2 inches with rack', CURRENT_TIMESTAMP, 'Personal', 'Unknown')"
+  }
+
+### User Case 6: Adding a recurring task
+- **Input**: "Alice dance class every tuesday 2 pm"
+- **Output**: 
+  ```json
+  {
+    "query": "INSERT INTO notes (subject, details, createDate, category, status) VALUES ('Alice's Dance Class', 'Alice has dance class every Tuesday at 2 PM', CURRENT_TIMESTAMP, 'Personal', 'Recurring')"
   }
 
 ## Benefits
