@@ -7,8 +7,8 @@ CREATE TABLE IF NOT EXISTS notes (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     subject TEXT NOT NULL,
     details TEXT NOT NULL,
-    deadline DATE,  -- 'DATE' type, renamed from 'dueDate' to 'deadline'
-    createDate TIMESTAMP DEFAULT CURRENT_TIMESTAMP, -- Automatic timestamping
+    deadline TEXT,  -- in "YYYY-MM-DD HH:MM:SS" fromat
+    createDate TEXT, -- in "YYYY-MM-DD HH:MM:SS" format
     location TEXT,
     category TEXT,
     status TEXT NOT NULL
