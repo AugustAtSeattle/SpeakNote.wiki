@@ -16,7 +16,8 @@ The SQL Query Composer GPTs are key to enabling users to add notes to the SpeakN
 - **Output**: 
   ```json
   {
-    "query": "INSERT INTO notes (subject, details, createDate, deadline, category, status) VALUES ('Meeting Reminder', 'Meeting scheduled for tomorrow at 10 AM', CURRENT_TIMESTAMP, DATE('now', '+1 day'), 'Work', 'Pending')"
+    "query": "INSERT INTO notes (subject, details, createDate, deadline, category, status) VALUES ('Meeting Reminder', 'Meeting scheduled for tomorrow at 10 AM', '2024-03-15 15:45:30', '2024-03-16 10:00:00', 'Work', 'Pending')",
+    "description": "There is a meeting on march 16 2024 10 am"
   }
 
 
@@ -25,7 +26,8 @@ The SQL Query Composer GPTs are key to enabling users to add notes to the SpeakN
 - **Output**: 
   ```json
   {
-    "query": "INSERT INTO notes (subject, details, createDate, category, status) VALUES ('Son's Weight', 'My son weighs 100 pounds', CURRENT_TIMESTAMP, 'Health', 'Unknown')"
+    "query": "INSERT INTO notes (subject, details, createDate, category, status) VALUES ('Son's Weight', 'My son weighs 100 pounds', '2024-03-13 15:47:30', 'Health', 'Unknown')",
+    "description": "Your son weighed 100 pounds on 2024 March 13."
   }
 
 ### User Case 3: Query Personal Notes
@@ -33,15 +35,17 @@ The SQL Query Composer GPTs are key to enabling users to add notes to the SpeakN
 - **Output**: 
   ```json
   {
-    "query": "SELECT details FROM notes WHERE category = 'Health' AND (subject = 'Son''s Weight' OR details LIKE '%son weighs%') ORDER BY createDate DESC LIMIT 1"
+    "query": "SELECT details FROM notes WHERE category = 'Health' AND (subject = 'Son''s Weight' OR details LIKE '%son weighs%') ORDER BY createDate DESC LIMIT 1",
+    "description": "what's son weight?"
   }
 
 ### User Case 4: Adding a Shopping Task
-- **Input**: "Buy two dozens eggs from Costco"
+- **Input**: "Buy buy buy two dozens egg from Costco"
 - **Output**: 
   ```json
   {
-    "query": "INSERT INTO notes (subject, details, createDate, category, status) VALUES ('Grocery Shopping', 'Buy two dozens eggs from Costco', CURRENT_TIMESTAMP, 'Shopping', 'Pending')"
+    "query": "INSERT INTO notes (subject, details, createDate, category, status) VALUES ('Grocery Shopping', 'Buy two dozens eggs from Costco', '2024-03-15 15:45:30', 'Shopping', 'Pending')",
+    "description": "Buy two dozen eggs from Costco"
   }
 
 ### User Case 5: Adding a Fact
@@ -49,7 +53,8 @@ The SQL Query Composer GPTs are key to enabling users to add notes to the SpeakN
 - **Output**: 
   ```json
   {
-    "query": "INSERT INTO notes (subject, details, createDate, category, status) VALUES ('Tundra's Height', 'Tundra's height is 7 feet 2 inches with rack', CURRENT_TIMESTAMP, 'Personal', 'Unknown')"
+    "query": "INSERT INTO notes (subject, details, createDate, category, status) VALUES ('Tundra's Height', 'Tundra's height is 7 feet 2 inches with rack', '2022-03-15 22:45:30', 'Personal', 'Unknown')",
+    "description": "Tundra's height 7 feet 2 with rack"
   }
 
 ### User Case 6: Adding a recurring task
@@ -57,7 +62,8 @@ The SQL Query Composer GPTs are key to enabling users to add notes to the SpeakN
 - **Output**: 
   ```json
   {
-    "query": "INSERT INTO notes (subject, details, createDate, category, status) VALUES ('Alice's Dance Class', 'Alice has dance class every Tuesday at 2 PM', CURRENT_TIMESTAMP, 'Personal', 'Recurring')"
+    "query": "INSERT INTO notes (subject, details, createDate, category, status) VALUES ('Alice's Dance Class', 'Alice has dance class every Tuesday at 2 PM', '2012-03-15 22:45:30', 'Personal', 'Recurring')",
+    "description": "Alice's Dance Class every Tuesday at 2 PM"
   }
 
 ## Benefits
